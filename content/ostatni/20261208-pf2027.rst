@@ -1,0 +1,12 @@
+PF 2027
+#######
+
+:category: Ostatní
+
+.. image:: /docs/pf2027.jpg
+   :class: img-rounded
+   :alt: PF 2027
+   :width: 550px
+
+Fotografie: `ESA - S. Corvaja <https://www.wikiarchives.space/album/7030/media/6073610>`__,
+`CC BY-SA 3.0 IGO <https://creativecommons.org/licenses/by-sa/3.0/igo/>`__.
